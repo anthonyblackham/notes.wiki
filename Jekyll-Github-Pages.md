@@ -15,7 +15,6 @@ sudo gem install jekyll bundler
 sudo gem install jekyll-sitemap
 sudo gem install jekyll-paginate
 sudo gem install jemoji
-
 ```
 
 ### Using Jekyll
