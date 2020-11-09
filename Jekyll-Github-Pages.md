@@ -2,6 +2,8 @@
 
 I work on a variety of projects and write copious notes and documentation along the way but never quite make it to the final step of documenting the final products. I've attempted to create blogs on many different platforms with varying levels of cost and complexity, but I've always come back to using static site generators.
 
+## Types of Blogs:
+
 I won't go into great detail here but it's worth mentioning the benefits and drawbacks of static site generators (SSG) like Jekyll over full Content Management Systems (CMS) like Wordpress. For simplicity you can view a static site generator as a happy medium between the basic html pages you created as your web site in your high school tech class and a full managed website with databases, servers and the sorts. 
 
 This is a general pros and cons list of using Jekyll + Github Pages over something like Wordpress with a web host:
@@ -33,7 +35,9 @@ This is a general pros and cons list of using Jekyll + Github Pages over somethi
 
 Both options are good, it's really just a matter of what platform will fit the best for what you are trying to accomplish. I personally see static site generators used more in the technical world with portfolios and tech blogs. I use Github regularly for projects so it makes sense for me to use Jekyll with Github Pages. 
 
-The following is a rough outline of the steps I took to create this blog.
+## Creating this Blog
+
+One of the simplest ways to create a blog is to use a Jekyll theme that someone already created and then modify and add your own content to make it your own. You can create and manage everything directly through the Github web interface but I find it easier to test and troubleshoot locally on my computer before pushing to my Github repository. 
 
 ### Installing Jekyll:
 
