@@ -135,3 +135,27 @@ exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock"]
 You can switch out the relevant fields and add your own images and favicons under `flexible-jekyll/assets/img/` and `flexible-jekyll/assets/img/favicon/`
 
 ## Adding Posts
+
+To create a post you'll need to create a `.markdown` file in `flexible-jekyll/assets/posts/`
+
+The filename should have the pattern `YYYY-MM-DD-post-title.markdown` eg `2020-11-09-making-a-blog.markdown`
+
+The general header looks like this:
+
+```
+---
+layout: post
+title: How to Make a Blog
+date: 2020-11-09 5:30:00 +0800
+description: This post describes how to make a blog using Jekyll and Github Pages # Add post description (optional)
+img: making-a-blog.png # Add image post (optional)
+fig-caption: # Add figcaption (optional)
+tags: [Blog, Writing]
+---
+```
+
+As above you'll want to put any image assets in `flexible-jekyll/assets/img/`. All that's left is to fill the body with content using the markdown format and save the markdown file and you've finished your first post. 
+
+### Summary
+
+This is just the basic get up and running tutorial but there are plenty of other options to tweak and modify the blog to make it unique and provide a platform that will showcase everything that you have to offer to the world.
