@@ -40,9 +40,11 @@ For a Repository:
 
 Create empty new repository
 
+```
 git clone --bare https://github.com/username/oldrepo.git
 cd oldrepo.git/
 git push --mirror https://github.com/username/newrepo.git
+```
 
 then you can delete the old repository.
 
@@ -52,9 +54,11 @@ You can change the authorship as above
 
 create a blank wiki page
 
+```
 git clone --bare https://github.com/username/oldrepo.wiki.git
 cd oldrepo.wiki.git/
 git push --mirror https://github.com/username/newrepo.wiki.git
+```
 
 then you can delete the old repository
 
