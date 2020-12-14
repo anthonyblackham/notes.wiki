@@ -38,5 +38,27 @@ Exit out of the Registry File Editor. You will have to restart your Windows 10 P
 
 ### Installing Linux
 
+Plug harddrive back in.
 Put in bootable media, install alongside windows.
 may need to update grub with `sudo update-grub`
+
+### Linux Configurations:
+
+Install ReFind
+
+```
+$ sudo apt-add-repository ppa:rodsmith/refind
+$ sudo apt-get update
+$ sudo apt-get install refind
+```
+
+To install the minimal theme create a themes folder in the rEFInd boot directory at `/boot/efi/EFI/refind`
+
+clone the repository using this command:
+
+```
+git clone https://github.com/EvanPurkhiser/rEFInd-minimal.git
+```
+
+add include `themes/rEFInd-minimal/theme.conf` at the end of `refind.conf`
+
