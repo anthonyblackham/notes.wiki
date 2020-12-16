@@ -60,5 +60,26 @@ clone the repository using this command:
 git clone https://github.com/EvanPurkhiser/rEFInd-minimal.git
 ```
 
-add include `themes/rEFInd-minimal/theme.conf` at the end of `refind.conf`
+add `include themes/rEFInd-minimal/theme.conf` at the end of `refind.conf`
 
+
+### Pop OS Configs
+
+Installing Refind:
+
+```
+sudo apt-get install refind
+```
+
+Using LUKS encrypted system
+
+create file called `refind.linux.conf` in your boot partition (check uuid with `sudo blkid`)
+
+```
+"Boot with standard options"  "root=UUID=80c1b568-6346-4a3d-9916-d0000b085cca cryptdevice=/dev/sda2:cryptroot:allow-discards ro rootfstype=ext4 quiet splash vt.handoff=7"
+
+or 
+
+"Boot with standard options"  "root=UUID=220e8e2d-60a5-49a7-b5e0-80afde256ed6 cryptdevice=/dev/sda3:cryptroot:allow-discards ro rootfstype=ext4 quiet splash vt.handoff=7"
+```
+ 
