@@ -49,6 +49,55 @@ Nvidia 3060-ti results: 7441
 =======================================================
 ```
 
+AMD 5700 XT Results: 19785 
+
+```
+=======================================================
+    glmark2 2014.03+git20150611.fa71af2d
+=======================================================
+    OpenGL Information
+    GL_VENDOR:     X.Org
+    GL_RENDERER:   AMD Radeon RX 5700 XT (NAVI10, DRM 3.38.0, 5.8.0-7630-generic, LLVM 11.0.0)
+    GL_VERSION:    4.6 (Compatibility Profile) Mesa 20.2.1
+=======================================================
+[build] use-vbo=false: FPS: 17997 FrameTime: 0.056 ms
+[build] use-vbo=true: FPS: 26101 FrameTime: 0.038 ms
+[texture] texture-filter=nearest: FPS: 25726 FrameTime: 0.039 ms
+[texture] texture-filter=linear: FPS: 25431 FrameTime: 0.039 ms
+[texture] texture-filter=mipmap: FPS: 25021 FrameTime: 0.040 ms
+[shading] shading=gouraud: FPS: 25677 FrameTime: 0.039 ms
+[shading] shading=blinn-phong-inf: FPS: 25792 FrameTime: 0.039 ms
+[shading] shading=phong: FPS: 26148 FrameTime: 0.038 ms
+[shading] shading=cel: FPS: 25621 FrameTime: 0.039 ms
+[bump] bump-render=high-poly: FPS: 24005 FrameTime: 0.042 ms
+[bump] bump-render=normals: FPS: 26108 FrameTime: 0.038 ms
+[bump] bump-render=height: FPS: 25249 FrameTime: 0.040 ms
+[effect2d] kernel=0,1,0;1,-4,1;0,1,0;: FPS: 23650 FrameTime: 0.042 ms
+[effect2d] kernel=1,1,1,1,1;1,1,1,1,1;1,1,1,1,1;: FPS: 16352 FrameTime: 0.061 ms
+[pulsar] light=false:quads=5:texture=false: FPS: 23669 FrameTime: 0.042 ms
+[desktop] blur-radius=5:effect=blur:passes=1:separable=true:windows=4: FPS: 11720 FrameTime: 0.085 ms
+[desktop] effect=shadow:windows=4: FPS: 13490 FrameTime: 0.074 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 2363 FrameTime: 0.423 ms
+[buffer] columns=200:interleave=false:update-dispersion=0.9:update-fraction=0.5:update-method=subdata: FPS: 2694 FrameTime: 0.371 ms
+[buffer] columns=200:interleave=true:update-dispersion=0.9:update-fraction=0.5:update-method=map: FPS: 2419 FrameTime: 0.413 ms
+[ideas] speed=duration: FPS: 6209 FrameTime: 0.161 ms
+[jellyfish] <default>: FPS: 22214 FrameTime: 0.045 ms
+[terrain] <default>: FPS: 3219 FrameTime: 0.311 ms
+[shadow] <default>: FPS: 21112 FrameTime: 0.047 ms
+[refract] <default>: FPS: 8466 FrameTime: 0.118 ms
+[conditionals] fragment-steps=0:vertex-steps=0: FPS: 24362 FrameTime: 0.041 ms
+[conditionals] fragment-steps=5:vertex-steps=0: FPS: 24386 FrameTime: 0.041 ms
+[conditionals] fragment-steps=0:vertex-steps=5: FPS: 25039 FrameTime: 0.040 ms
+[function] fragment-complexity=low:fragment-steps=5: FPS: 24850 FrameTime: 0.040 ms
+[function] fragment-complexity=medium:fragment-steps=5: FPS: 24181 FrameTime: 0.041 ms
+[loop] fragment-loop=false:fragment-steps=5:vertex-steps=5: FPS: 24866 FrameTime: 0.040 ms
+[loop] fragment-steps=5:fragment-uniform=false:vertex-steps=5: FPS: 23830 FrameTime: 0.042 ms
+[loop] fragment-steps=5:fragment-uniform=true:vertex-steps=5: FPS: 24939 FrameTime: 0.040 ms
+=======================================================
+                                  glmark2 Score: 19785 
+=======================================================
+```
+
 UNIGINE Valley Benchmark
 
 ```
