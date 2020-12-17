@@ -98,7 +98,7 @@ AMD 5700 XT Results: 19785
 =======================================================
 ```
 
-UNIGINE Valley Benchmark
+Unigine Nvidia 3060-ti results: 2370
 
 ```
 Unigine Valley Benchmark 1.0
@@ -130,7 +130,7 @@ Powered by UNIGINE Engine
 Unigine Corp. © 2005-2013
 ```
 
-5700XT Unigine: 1990
+Unigine AMD 5700 XT Results: 1990
 
 ```
 Unigine Valley Benchmark 1.0
