@@ -49,3 +49,34 @@ Nvidia 3060-ti results: 7441
 =======================================================
 ```
 
+UNIGINE Valley Benchmark
+
+```
+Unigine Valley Benchmark 1.0
+FPS:	
+56.6
+Score:	
+2370
+Min FPS:	
+31.5
+Max FPS:	
+86.8
+System
+Platform:	
+Linux 5.8.0-7630-generic x86_64
+CPU model:	
+AMD Ryzen 7 3700X 8-Core Processor (3593MHz) x16
+GPU model:	
+Graphics Device PCI Express 455.38 (8192MB) x1
+Settings
+Render:	
+OpenGL
+Mode:	
+3840x2160 fullscreen
+Preset	
+Custom
+Quality	
+Ultra
+Powered by UNIGINE Engine
+Unigine Corp. © 2005-2013
+```
