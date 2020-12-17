@@ -129,3 +129,33 @@ Ultra
 Powered by UNIGINE Engine
 Unigine Corp. © 2005-2013
 ```
+
+5700XT Unigine: 1990
+
+```
+Unigine Valley Benchmark 1.0
+FPS:	
+47.6
+Score:	
+1990
+Min FPS:	
+32.0
+Max FPS:	
+73.3
+System
+Platform:	
+Linux 5.8.0-7630-generic x86_64
+CPU model:	
+AMD Ryzen 7 3700X 8-Core Processor (3592MHz) x16
+GPU model:	
+Unknown GPU (256MB) x1
+Settings
+Render:	
+OpenGL
+Mode:	
+3840x2160 fullscreen
+Preset	
+Custom
+Quality	
+Ultra
+```
