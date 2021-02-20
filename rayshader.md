@@ -38,6 +38,14 @@ Html Widgets:
 install.packages("htmlwidgets")
 ```
 
+install rgdal
+
+```
+sudo apt-get install libgdal1-dev libproj-dev
+sudo -i R
+install.packages('rgdal')
+```
+
 Test Rayshader with this test.R
 
 ```
