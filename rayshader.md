@@ -32,6 +32,12 @@ Leaflet tools:
 devtools::install_github("rstudio/leaflet")
 ```
 
+Html Widgets:
+
+```
+install.packages("htmlwidgets")
+```
+
 Test Rayshader with this test.R
 
 ```
