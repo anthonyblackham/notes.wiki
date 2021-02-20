@@ -26,6 +26,12 @@ Install rayshader:
 devtools::install_github("tylermorganwall/rayshader")
 ```
 
+Leaflet tools:
+
+```
+devtools::install_github("rstudio/leaflet")
+```
+
 Test Rayshader with this test.R
 
 ```
