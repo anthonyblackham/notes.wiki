@@ -46,6 +46,19 @@ sudo -i R
 install.packages('rgdal')
 ```
 
+av package
+
+```
+install.packages('av')
+```
+
+imagemagick install:
+
+```
+sudo apt-get install libmagick++-dev
+install.packages('magick')
+```
+
 Test Rayshader with this test.R
 
 ```
