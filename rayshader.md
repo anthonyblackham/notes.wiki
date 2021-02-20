@@ -1,0 +1,28 @@
+R has been referenced in a lot of articles and posts I've read so I figured this was a good excuse to learn how to use it. 
+
+Installing R on Pop OS (ubuntu based):
+
+```
+sudo apt-get install r-base
+```
+
+Installing devtools:
+
+```
+sudo apt-get install build-essential libcurl4-gnutls-dev libxml2-dev libssl-dev
+sudo -i R
+install.packages('devtools')
+```
+
+Install rayshader:
+
+```
+devtools::install_github("tylermorganwall/rayshader")
+```
+
+Test Rayshader with this test.R
+
+```
+your code here
+```
+
