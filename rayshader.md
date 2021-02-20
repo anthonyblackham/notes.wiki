@@ -6,6 +6,12 @@ Installing R on Pop OS (ubuntu based):
 sudo apt-get install r-base
 ```
 
+install scripting tools
+
+```
+sudo apt-get install littler
+```
+
 Installing devtools:
 
 ```
