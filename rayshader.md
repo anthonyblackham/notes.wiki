@@ -41,7 +41,7 @@ install.packages("htmlwidgets")
 install rgdal
 
 ```
-sudo apt-get install libgdal1-dev libproj-dev
+sudo apt-get install libgdal-dev libproj-dev
 sudo -i R
 install.packages('rgdal')
 ```
