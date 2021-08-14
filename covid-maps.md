@@ -33,3 +33,6 @@ Infections and Elections
 Dorling animation
 
 https://bl.ocks.org/veltman/938ea2d0ef98c02633bec15d6fb3a177
+
+https://observablehq.com/@joewdavies/dorling-cartogram-of-nuts-1-regions-by-population
+
