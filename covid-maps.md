@@ -36,3 +36,18 @@ https://bl.ocks.org/veltman/938ea2d0ef98c02633bec15d6fb3a177
 
 https://observablehq.com/@joewdavies/dorling-cartogram-of-nuts-1-regions-by-population
 
+https://github.com/veltman/flubber
+
+
+Other ideas:
+
+Built in Cartograms for an interactive D3 data set using hex bins, square bins, and normal albers state:
+
+https://blog.apps.npr.org/2015/05/11/hex-tile-maps.html
+
+something like the tool here:
+
+http://mapstarter.com/
+
+
+
