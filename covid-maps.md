@@ -29,3 +29,7 @@ reference https://www.nytimes.com/interactive/2021/04/17/us/vaccine-hesitancy-po
 title ideas:
 
 Infections and Elections
+
+Dorling animation
+
+https://bl.ocks.org/veltman/938ea2d0ef98c02633bec15d6fb3a177
