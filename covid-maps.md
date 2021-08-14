@@ -21,7 +21,10 @@ ideas of maps:
 county or state specific
 
 comparison of covid cases (first wave vs delta variant)
+
 comparison of vaccinations vs votes 
+
+reference https://www.nytimes.com/interactive/2021/04/17/us/vaccine-hesitancy-politics.html
 
 title ideas:
 
